@@ -1,11 +1,21 @@
-<div align="center">
+# Qui sap què? 🧠
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Una plataforma de gamificació educativa basada en el format de Jeopardy, potenciada per la IA de Google Gemini.
 
-  <h1>Built with AI Studio</h2>
+**Autoria**: David Cordones (2025)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Llicències
+- **Codi**: [GNU Affero General Public License v3.0 (AGPL v3)](LICENSE.txt).
+- **Contingut**: [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Característiques
+- Generació de preguntes intel·ligents per a qualsevol tema i nivell.
+- Pistes dinàmiques i explicacions enriquides.
+- Suport per a 5 idiomes: Català, Castellà, Gallec, Basc i Anglès.
+- Mode fosc/clar automàtic.
+- Disseny responsiu ideal per a projectors o tauletes.
 
-</div>
+## Com instal·lar
+1. `npm install`
+2. Configura la teva `API_KEY` de Gemini al fitxer `.env`.
+3. `npm run dev`
