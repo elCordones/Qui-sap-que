@@ -28,7 +28,7 @@ export const Footer: React.FC<FooterProps> = ({ t }) => {
           <div className="flex items-center gap-2">
             <span className="font-semibold">{t.footerLicenseCode}:</span>
             <a 
-              href="LICENSE.txt" 
+              href="LICENSE" 
               target="_blank" 
               rel="noopener noreferrer"
               className="text-primary-600 hover:text-primary-700 dark:text-primary-400 dark:hover:text-primary-300 underline underline-offset-2 transition-colors"
